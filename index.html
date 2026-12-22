@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="az" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bootcamp 45 · Komanda portalı</title>
+<meta name="description" content="Bootcamp 45 tədris paneli: animasiyalı neyron şəbəkəsi başlığı, bento kartlar, mərhələlərə bölünmüş həftələr, iştirakçı qiymətləri və qiymətləndirmə bölmələri. Tünd şüşə (glass) dizayn, açıq rejim dəstəyi. Dashboard, learning management.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500;1,600&display=swap" rel="stylesheet">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<aside class="side" id="side" aria-label="Əsas menyu"></aside><div class="sh" id="sh"></div>
+<header class="nav"><button class="ib mb" id="mb" aria-label="Menyunu aç" aria-expanded="false">☰</button><div class="brand"><i></i>Bootcamp 45</div><a href="#xulase" data-s="xulase" class="on">Xülasə</a><a href="#heftaler" data-s="heftaler">Həftələr</a><a href="#baholama" data-s="baholama">Qiymətləndirmə</a><button class="ib" id="th" aria-label="Rejimi dəyiş">☀</button><div class="me"><i>X</i><b>Xumar Həsənova</b></div></header>
+<section class="dh" id="dh"><div class="dh-bg" aria-hidden="true"><canvas id="dCv"></canvas></div><div class="dn"><h2 id="dHi"></h2></div><figure class="dq3"><blockquote id="dQt"></blockquote><cite id="dAu"></cite></figure></section>
+<main>
+<div class="act" id="xulase"><button class="btn" data-t="Google cədvəli ilə sinxronlaşdırıldı (nümunə)">Google-dan yenilə</button><button class="btn g" data-t="Excel yükləmə nümunə səhifədə qapalıdır">Excel yüklə</button><span>Son yenilənmə: 2026-10-26 23:45</span></div>
+<div class="bento">
+<div class="t s5 rv"><div class="tr"><div class="rg" style="--p:68"></div><div><small>Cari tamamlanma</small><div class="big">68%</div><p>7 həftə üzrə təhvil verilən / gözlənilən</p></div></div></div>
+<div class="t s3 rv" style="--i:1"><div class="tr"><div class="rg" style="--p:40"></div><div><small>12 həftə üzrə</small><div class="big">40%</div></div></div></div>
+<div class="t rv" style="--i:2"><small>Orta qiymət</small><div class="big">9.48 <span style="font-size:.45em;opacity:.6;-webkit-text-fill-color:var(--mut)">/ 10</span></div><p>Qiymətləndirilmiş bütün tapşırıqlar</p></div>
+<div class="t s7 rv"><small>Həftələr üzrə tamamlanma</small><div class="bars" id="bars"></div></div>
+<div class="t s5 rv" style="--i:1"><small>Diqqət tələb edir</small><ul class="att" id="att"></ul></div>
+</div>
+<div class="sh2 rv" id="heftaler"><div><h2>Həftələr</h2><p>Bootcamp üç mərhələyə bölünüb. 6 və 7-ci həftələri açıb iştirakçı üzrə qiymətlərə bax və redaktə et.</p></div><div class="tools"><select id="wsel" aria-label="Həftə"><option value="">Bütün həftələr</option></select><input id="q" type="search" placeholder="ID və ya ad axtar" aria-label="İştirakçı axtar"><button class="btn g" id="all">Hamısını aç</button></div></div>
+<div id="weeks"></div>
+<div class="sh2 rv" id="baholama"><div><h2>Qiymətləndirmə bölmələri</h2><p>Bölmələr arasında keç. Hazırda yalnız ev tapşırıqları və case study-lər yüklənib.</p></div></div>
+<div class="tabs rv" id="tabs"></div><div class="empty rv" id="tabmsg"></div>
+</main>
+<footer>Bootcamp 45 · Tədris və Karyera şöbəsi · Nümunə dizayn</footer>
+<div class="hub" id="hub" aria-hidden="true"></div>
+<div id="pages"></div>
+<div class="toast" id="toast"></div>
+<script src="js/script.js"></script>
+</body>
+</html>
